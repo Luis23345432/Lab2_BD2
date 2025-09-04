@@ -1,0 +1,6 @@
+*.bin
+*.dat
+*.png
+*.pdf
+*.cpp
+/.idea/
